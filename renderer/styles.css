@@ -84,8 +84,12 @@ body.focus-mode #panes { top: 34px; }
 .tab.active { color: var(--text-1); background: var(--bg-0); }
 .tab.dragging { opacity: 0.4; }
 .tab .dot { width: 6px; height: 6px; border-radius: 50%; }
-.tab .close { color: var(--text-4); }
-.tab .close:hover { color: var(--text-1); }
+.tab .close {
+  display: flex; align-items: center; justify-content: center;
+  width: 16px; height: 16px; margin-left: 4px; border-radius: 4px;
+  color: var(--text-4); cursor: pointer; flex: none;
+}
+.tab .close:hover { color: var(--text-1); background: var(--border-2); }
 .tab-label {
   max-width: 160px;
   overflow: hidden;

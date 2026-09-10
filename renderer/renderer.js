@@ -712,6 +712,322 @@ const THEMES = {
       accent: "#333333", accentHover: "#525252", accentText: "#ffffff",
     },
   },
+  // ---- Requested additions: a mix of well-known editor/terminal palettes
+  // (Catppuccin Latte, Rosé Pine, Kanagawa, Oxocarbon, GitHub Light, Ayu
+  // Mirage, Cobalt2, Vitesse Dark) and a few fun/novelty ones (Matrix,
+  // Ubuntu, PowerShell Blue, Cyberpunk, Aurora).
+  "catppuccin-latte": {
+    label: "Catppuccin Latte",
+    type: "light",
+    colors: {
+      background: "#eff1f5",
+      foreground: "#4c4f69",
+      cursor: "#dc8a78",
+      selectionBackground: "#acb0be",
+      black: "#5c5f77",
+      red: "#d20f39",
+      green: "#40a02b",
+      yellow: "#df8e1d",
+      blue: "#1e66f5",
+      magenta: "#ea76cb",
+      cyan: "#179299",
+      white: "#acb0be",
+    },
+    chrome: {
+      bg0: "#eff1f5", bg1: "#e6e9ef", bg2: "#dce0e8", bg3: "#ccd0da",
+      text1: "#4c4f69", text2: "#5c5f77", text3: "#6c6f85", text4: "#8c8fa1",
+      border1: "#ccd0da", border2: "#bcc0cc", border3: "#acb0be",
+      accent: "#1e66f5", accentHover: "#7287fd", accentText: "#eff1f5",
+    },
+  },
+  "rose-pine": {
+    label: "Rosé Pine",
+    type: "dark",
+    colors: {
+      background: "#191724",
+      foreground: "#e0def4",
+      cursor: "#e0def4",
+      selectionBackground: "#403d52",
+      black: "#26233a",
+      red: "#eb6f92",
+      green: "#31748f",
+      yellow: "#f6c177",
+      blue: "#9ccfd8",
+      magenta: "#c4a7e7",
+      cyan: "#ebbcba",
+      white: "#e0def4",
+    },
+    chrome: {
+      bg0: "#191724", bg1: "#1f1d2e", bg2: "#26233a", bg3: "#403d52",
+      text1: "#e0def4", text2: "#908caa", text3: "#6e6a86", text4: "#524f67",
+      border1: "#26233a", border2: "#403d52", border3: "#524f67",
+      accent: "#c4a7e7", accentHover: "#ebbcba", accentText: "#191724",
+    },
+  },
+  kanagawa: {
+    label: "Kanagawa",
+    type: "dark",
+    colors: {
+      background: "#1f1f28",
+      foreground: "#dcd7ba",
+      cursor: "#c8c093",
+      selectionBackground: "#2d4f67",
+      black: "#16161d",
+      red: "#c34043",
+      green: "#76946a",
+      yellow: "#e6c384",
+      blue: "#7e9cd8",
+      magenta: "#957fb8",
+      cyan: "#7aa89f",
+      white: "#dcd7ba",
+    },
+    chrome: {
+      bg0: "#1f1f28", bg1: "#16161d", bg2: "#2a2a37", bg3: "#363646",
+      text1: "#dcd7ba", text2: "#c8c093", text3: "#a6a69c", text4: "#727169",
+      border1: "#363646", border2: "#54546d", border3: "#727169",
+      accent: "#7e9cd8", accentHover: "#957fb8", accentText: "#1f1f28",
+    },
+  },
+  oxocarbon: {
+    label: "Oxocarbon",
+    type: "dark",
+    colors: {
+      background: "#161616",
+      foreground: "#f2f4f8",
+      cursor: "#33b1ff",
+      selectionBackground: "#393939",
+      black: "#262626",
+      red: "#ee5396",
+      green: "#42be65",
+      yellow: "#ffe97b",
+      blue: "#33b1ff",
+      magenta: "#ff7eb6",
+      cyan: "#3ddbd9",
+      white: "#dde1e6",
+    },
+    chrome: {
+      bg0: "#161616", bg1: "#0f0f0f", bg2: "#262626", bg3: "#393939",
+      text1: "#f2f4f8", text2: "#dde1e6", text3: "#c6c6c6", text4: "#8d8d8d",
+      border1: "#393939", border2: "#525252", border3: "#6f6f6f",
+      accent: "#33b1ff", accentHover: "#78a9ff", accentText: "#161616",
+    },
+  },
+  "github-light": {
+    label: "GitHub Light",
+    type: "light",
+    colors: {
+      background: "#ffffff",
+      foreground: "#24292e",
+      cursor: "#044289",
+      selectionBackground: "#c8e1ff",
+      black: "#24292e",
+      red: "#d73a49",
+      green: "#28a745",
+      yellow: "#dbab09",
+      blue: "#0366d6",
+      magenta: "#5a32a3",
+      cyan: "#1b7c83",
+      white: "#6a737d",
+    },
+    chrome: {
+      bg0: "#ffffff", bg1: "#f6f8fa", bg2: "#eaecef", bg3: "#e1e4e8",
+      text1: "#24292e", text2: "#444d56", text3: "#586069", text4: "#6a737d",
+      border1: "#e1e4e8", border2: "#d1d5da", border3: "#959da5",
+      accent: "#0366d6", accentHover: "#2188ff", accentText: "#ffffff",
+    },
+  },
+  "ayu-mirage": {
+    label: "Ayu Mirage",
+    type: "dark",
+    colors: {
+      background: "#1f2430",
+      foreground: "#cbccc6",
+      cursor: "#ffcc66",
+      selectionBackground: "#33415e",
+      black: "#191e2a",
+      red: "#ff3333",
+      green: "#bae67e",
+      yellow: "#ffa759",
+      blue: "#73d0ff",
+      magenta: "#d4bfff",
+      cyan: "#95e6cb",
+      white: "#c7c7c7",
+    },
+    chrome: {
+      bg0: "#1f2430", bg1: "#191e2a", bg2: "#232834", bg3: "#2d3343",
+      text1: "#cbccc6", text2: "#c7c7c7", text3: "#8a919c", text4: "#5c6773",
+      border1: "#2d3343", border2: "#33415e", border3: "#4d5566",
+      accent: "#ffcc66", accentHover: "#ffd173", accentText: "#1f2430",
+    },
+  },
+  cobalt2: {
+    label: "Cobalt2",
+    type: "dark",
+    colors: {
+      background: "#193549",
+      foreground: "#ffffff",
+      cursor: "#ffc600",
+      selectionBackground: "#0050a4",
+      black: "#000000",
+      red: "#ff2222",
+      green: "#a5ff90",
+      yellow: "#ffc600",
+      blue: "#9effff",
+      magenta: "#ff9d00",
+      cyan: "#80ffbb",
+      white: "#ffffff",
+    },
+    chrome: {
+      bg0: "#193549", bg1: "#15232d", bg2: "#1f4662", bg3: "#0050a4",
+      text1: "#ffffff", text2: "#cde3f0", text3: "#8fb8d6", text4: "#5f8ab1",
+      border1: "#0050a4", border2: "#1f4662", border3: "#2c6693",
+      accent: "#ffc600", accentHover: "#ffd633", accentText: "#193549",
+    },
+  },
+  "vitesse-dark": {
+    label: "Vitesse Dark",
+    type: "dark",
+    colors: {
+      background: "#121212",
+      foreground: "#dbd7ca",
+      cursor: "#e6cc77",
+      selectionBackground: "#2f2f2f",
+      black: "#393a34",
+      red: "#cb7676",
+      green: "#8bd49c",
+      yellow: "#e6cc77",
+      blue: "#6394bf",
+      magenta: "#a37acc",
+      cyan: "#5eaab5",
+      white: "#d9d9d9",
+    },
+    chrome: {
+      bg0: "#121212", bg1: "#0e0e0e", bg2: "#1a1a1a", bg3: "#262626",
+      text1: "#dbd7ca", text2: "#b8b5aa", text3: "#8a8778", text4: "#666358",
+      border1: "#262626", border2: "#333333", border3: "#4d4d4d",
+      accent: "#6394bf", accentHover: "#7ea8cf", accentText: "#121212",
+    },
+  },
+  matrix: {
+    label: "Matrix",
+    type: "dark",
+    colors: {
+      background: "#000000",
+      foreground: "#00ff41",
+      cursor: "#00ff41",
+      selectionBackground: "#003b00",
+      black: "#000000",
+      red: "#008f11",
+      green: "#00ff41",
+      yellow: "#00cc33",
+      blue: "#005f1a",
+      magenta: "#00b32d",
+      cyan: "#00ff9c",
+      white: "#00ff41",
+    },
+    chrome: {
+      bg0: "#000000", bg1: "#030303", bg2: "#061006", bg3: "#0a1f0a",
+      text1: "#00ff41", text2: "#00cc33", text3: "#009926", text4: "#006619",
+      border1: "#0a1f0a", border2: "#0f2f0f", border3: "#1a4d1a",
+      accent: "#00ff41", accentHover: "#4dff7a", accentText: "#000000",
+    },
+  },
+  ubuntu: {
+    label: "Ubuntu",
+    type: "dark",
+    colors: {
+      background: "#300a24",
+      foreground: "#ffffff",
+      cursor: "#ffffff",
+      selectionBackground: "#5e2750",
+      black: "#2e3436",
+      red: "#cc0000",
+      green: "#4e9a06",
+      yellow: "#c4a000",
+      blue: "#3465a4",
+      magenta: "#75507b",
+      cyan: "#06989a",
+      white: "#d3d7cf",
+    },
+    chrome: {
+      bg0: "#300a24", bg1: "#2c0921", bg2: "#3d0f30", bg3: "#5e2750",
+      text1: "#ffffff", text2: "#e6d7e0", text3: "#b799ac", text4: "#8a6d80",
+      border1: "#3d0f30", border2: "#5e2750", border3: "#7a3568",
+      accent: "#e95420", accentHover: "#f2703f", accentText: "#ffffff",
+    },
+  },
+  "powershell-blue": {
+    label: "PowerShell Blue",
+    type: "dark",
+    colors: {
+      background: "#012456",
+      foreground: "#ffffff",
+      cursor: "#ffff00",
+      selectionBackground: "#003377",
+      black: "#0c0c0c",
+      red: "#c50f1f",
+      green: "#13a10e",
+      yellow: "#c19c00",
+      blue: "#3b78ff",
+      magenta: "#881798",
+      cyan: "#3a96dd",
+      white: "#cccccc",
+    },
+    chrome: {
+      bg0: "#012456", bg1: "#011a3f", bg2: "#013169", bg3: "#013e85",
+      text1: "#ffffff", text2: "#d6e4ff", text3: "#a3c1ea", text4: "#6f95c2",
+      border1: "#013169", border2: "#013e85", border3: "#1f5aa3",
+      accent: "#3a96dd", accentHover: "#5cb3f0", accentText: "#012456",
+    },
+  },
+  cyberpunk: {
+    label: "Cyberpunk",
+    type: "dark",
+    colors: {
+      background: "#0d0221",
+      foreground: "#f2f2f2",
+      cursor: "#ff2079",
+      selectionBackground: "#2d1b4e",
+      black: "#170a3d",
+      red: "#ff2079",
+      green: "#00ff9f",
+      yellow: "#fcee0c",
+      blue: "#00b8ff",
+      magenta: "#d600ff",
+      cyan: "#00fff9",
+      white: "#f2f2f2",
+    },
+    chrome: {
+      bg0: "#0d0221", bg1: "#0a011a", bg2: "#170a3d", bg3: "#2d1b4e",
+      text1: "#f2f2f2", text2: "#d9c9ff", text3: "#a68fd9", text4: "#7358a6",
+      border1: "#2d1b4e", border2: "#3d2566", border3: "#5c3899",
+      accent: "#ff2079", accentHover: "#ff4d97", accentText: "#0d0221",
+    },
+  },
+  aurora: {
+    label: "Aurora",
+    type: "dark",
+    colors: {
+      background: "#1a1b2e",
+      foreground: "#eef1f8",
+      cursor: "#7ee8fa",
+      selectionBackground: "#2e2f52",
+      black: "#232446",
+      red: "#f25f7c",
+      green: "#58e6a8",
+      yellow: "#f4d35e",
+      blue: "#6c8eef",
+      magenta: "#b988f0",
+      cyan: "#7ee8fa",
+      white: "#eef1f8",
+    },
+    chrome: {
+      bg0: "#1a1b2e", bg1: "#14152a", bg2: "#232446", bg3: "#2e2f52",
+      text1: "#eef1f8", text2: "#c9cce0", text3: "#9296b8", text4: "#666a8f",
+      border1: "#2e2f52", border2: "#3b3d6b", border3: "#565a94",
+      accent: "#b988f0", accentHover: "#cba3f5", accentText: "#14152a",
+    },
+  },
 };
 
 /* ---------------- fonts (incl. macOS system fonts) ---------------- */
@@ -1655,6 +1971,18 @@ function createTab(shell, cwd) {
     <span class="tab-label">${SHELL_META[shell].label}</span>
     <span class="close">✕</span>
   `;
+  // Same "starts a drag instead of registering the click" issue as
+  // startRenameTab's input field (see the comment above it): the close
+  // button sits inside a draggable="true" tab, so Chromium/WebView2 tends
+  // to interpret the mousedown-then-tiny-move here as the start of a
+  // tab-reorder drag, which swallows the click and makes the ✕ button hard
+  // to hit. preventDefault on mousedown (not click) is what actually stops
+  // the native drag from starting.
+  const closeBtn = tabEl.querySelector(".close");
+  closeBtn.addEventListener("mousedown", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+  });
   tabEl.addEventListener("click", (e) => {
     if (e.target.classList.contains("close")) {
       closeTabById(tabId);
@@ -1750,9 +2078,21 @@ window.api.onData(({ id, data }) => {
 window.api.onOpenInFolder((path) => {
   if (path) createTab(settings.defaultShell, path);
 });
+// pty:exit only fires when the pty's own top-level process - the shell
+// itself (powershell.exe/cmd.exe/wsl.exe) - actually terminates, never when
+// a program *running inside* that shell exits or gets interrupted with
+// Ctrl+C (that only ends the child program; the shell process underneath
+// keeps running and keeps its pty alive). So whenever this does fire, the
+// session is really over - whether the user typed `exit`, closed the
+// window from the other side (WSL), or the shell crashed - and the right
+// move is to close the pane/tab immediately, the way every other terminal
+// app does, rather than leaving a dead pane behind with a
+// "[process exited]" message in it.
 window.api.onExit(({ id }) => {
   const pane = panesById.get(id);
-  if (pane) pane.term.write("\r\n\x1b[90m[process exited]\x1b[0m\r\n");
+  if (!pane) return;
+  const tab = tabs.get(pane.tabId);
+  if (tab) closePane(tab, id);
 });
 
 /* ---- new-tab buttons ---- */
@@ -2246,6 +2586,15 @@ function setFontFromPalette(fontKey) {
   window.api.setSettings(settings);
 }
 
+// Opens the settings panel already switched to the given tab - used by the
+// palette entries below so e.g. "Themes" lands the user on Appearance
+// instead of always defaulting to General like a plain openSettings() call
+// (populateSettingsForm() resets to "general" every time it's opened).
+function openSettingsTab(tabId) {
+  openSettings();
+  switchSettingsTab(tabId);
+}
+
 // Rebuilt fresh every time the palette opens (rather than once at boot) so
 // shortcut hints always reflect the current keyBindings.
 function buildPaletteCommands() {
@@ -2262,7 +2611,9 @@ function buildPaletteCommands() {
     { label: "New Tab: cmd", run: () => createTab("cmd") },
     { label: "New Tab: PowerShell", run: () => createTab("powershell") },
     { label: "New Tab: WSL", run: () => createTab("wsl") },
-    { label: "Open Settings", run: () => openSettings() }
+    { label: "Open Settings: General", run: () => openSettingsTab("general") },
+    { label: "Open Settings: Appearance (Themes, Fonts)", run: () => openSettingsTab("appearance") },
+    { label: "Open Settings: Shortcuts", run: () => openSettingsTab("shortcuts") }
   );
 
   for (const [key, t] of Object.entries(THEMES)) {
