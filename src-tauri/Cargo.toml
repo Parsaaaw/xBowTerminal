@@ -1,6 +1,6 @@
 [package]
 name = "xbow"
-version = "18.2.0"
+version = "1.18.3"
 edition = "2021"
 
 [build-dependencies]

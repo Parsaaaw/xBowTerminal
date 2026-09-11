@@ -1075,6 +1075,15 @@ const DEFAULT_KEYBINDINGS = {
   zoomPane: "ctrl+shift+z",
   commandPalette: "ctrl+shift+p",
   focusMode: "ctrl+shift+/",
+  gotoTab1: "ctrl+shift+1",
+  gotoTab2: "ctrl+shift+2",
+  gotoTab3: "ctrl+shift+3",
+  gotoTab4: "ctrl+shift+4",
+  gotoTab5: "ctrl+shift+5",
+  gotoTab6: "ctrl+shift+6",
+  gotoTab7: "ctrl+shift+7",
+  gotoTab8: "ctrl+shift+8",
+  gotoTab9: "ctrl+shift+9",
 };
 
 // Display order + labels for the settings panel's shortcut list.
@@ -1098,6 +1107,15 @@ const SHORTCUT_ACTIONS = [
   { id: "zoomPane", label: "Toggle zoom on active pane" },
   { id: "commandPalette", label: "Open command palette" },
   { id: "focusMode", label: "Toggle focus mode" },
+  { id: "gotoTab1", label: "Switch to tab 1" },
+  { id: "gotoTab2", label: "Switch to tab 2" },
+  { id: "gotoTab3", label: "Switch to tab 3" },
+  { id: "gotoTab4", label: "Switch to tab 4" },
+  { id: "gotoTab5", label: "Switch to tab 5" },
+  { id: "gotoTab6", label: "Switch to tab 6" },
+  { id: "gotoTab7", label: "Switch to tab 7" },
+  { id: "gotoTab8", label: "Switch to tab 8" },
+  { id: "gotoTab9", label: "Switch to tab 9" },
 ];
 
 const DEFAULT_SETTINGS = {
@@ -1331,6 +1349,15 @@ const ACTION_HANDLERS = {
   zoomPane: () => toggleZoomActivePane(),
   commandPalette: () => togglePalette(),
   focusMode: () => setFocusMode(!document.body.classList.contains("focus-mode")),
+  gotoTab1: () => switchToTabByIndex(0),
+  gotoTab2: () => switchToTabByIndex(1),
+  gotoTab3: () => switchToTabByIndex(2),
+  gotoTab4: () => switchToTabByIndex(3),
+  gotoTab5: () => switchToTabByIndex(4),
+  gotoTab6: () => switchToTabByIndex(5),
+  gotoTab7: () => switchToTabByIndex(6),
+  gotoTab8: () => switchToTabByIndex(7),
+  gotoTab9: () => switchToTabByIndex(8),
 };
 
 // Registered per-terminal via term.attachCustomKeyEventHandler so shortcuts
@@ -2041,6 +2068,18 @@ function switchToTab(tabId) {
   tab.rootEl.classList.add("active");
   closeSearchBar();
   fitAndResizeTabPanes(tab);
+}
+
+// Switches to the Nth tab in left-to-right visual order (0-based), used by
+// the ctrl+shift+1..9 shortcuts. `tabs` is kept in sync with on-screen tab
+// order by syncTabOrderFromDom() (see the drag-and-drop handlers above), so
+// [...tabs.keys()] already matches what the user sees left-to-right. Out-of-
+// range indices (e.g. ctrl+shift+5 with only 3 tabs open) are a silent
+// no-op rather than an error - nothing useful to switch to.
+function switchToTabByIndex(index) {
+  const ids = [...tabs.keys()];
+  if (index < 0 || index >= ids.length) return;
+  switchToTab(ids[index]);
 }
 
 function closeTabById(tabId) {
